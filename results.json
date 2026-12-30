@@ -1,0 +1,10 @@
+[
+  {"strategy": "offset", "changes": "none", "per_page": 0, "rows_returned": 2000, "shown": 2000, "duplicates": 0, "misses": 0, "expected": 2000, "deleted_during": 0, "ms": 1.9},
+  {"strategy": "keyset", "changes": "none", "per_page": 0, "rows_returned": 2000, "shown": 2000, "duplicates": 0, "misses": 0, "expected": 2000, "deleted_during": 0, "ms": 3.1},
+  {"strategy": "offset", "changes": "insert", "per_page": 5, "rows_returned": 2000, "shown": 1997, "duplicates": 3, "misses": 4, "expected": 2000, "deleted_during": 0, "ms": 2.7},
+  {"strategy": "keyset", "changes": "insert", "per_page": 5, "rows_returned": 2000, "shown": 2000, "duplicates": 0, "misses": 1, "expected": 2000, "deleted_during": 0, "ms": 3.9},
+  {"strategy": "offset", "changes": "delete", "per_page": 5, "rows_returned": 2000, "shown": 2000, "duplicates": 0, "misses": 160, "expected": 2000, "deleted_during": 200, "ms": 2.6},
+  {"strategy": "keyset", "changes": "delete", "per_page": 5, "rows_returned": 2000, "shown": 2000, "duplicates": 0, "misses": 0, "expected": 2000, "deleted_during": 200, "ms": 3.4},
+  {"strategy": "offset", "changes": "mixed", "per_page": 10, "rows_returned": 2000, "shown": 1999, "duplicates": 1, "misses": 164, "expected": 2000, "deleted_during": 200, "ms": 3.1},
+  {"strategy": "keyset", "changes": "mixed", "per_page": 10, "rows_returned": 2000, "shown": 2000, "duplicates": 0, "misses": 0, "expected": 2000, "deleted_during": 200, "ms": 4.1}
+]
